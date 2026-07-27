@@ -13,13 +13,13 @@ The solution integrates data from production, warehouse inventory, sales, foreca
 
 Supply chain teams often work with data distributed across multiple operational systems, making it difficult to answer critical business questions such as:
 
-Which SKUs are overstocked or at risk of stock-out?
-Which products are approaching expiry?
-How accurate is the demand forecast?
-Which warehouses require replenishment?
-Where are dispatch discrepancies occurring?
-Which SKUs are driving returns and damages?
-Which products are growing, declining, or seasonal?
+- Which SKUs are overstocked or at risk of stock-out?
+- Which products are approaching expiry?
+- How accurate is the demand forecast?
+- Which warehouses require replenishment?
+- Where are dispatch discrepancies occurring?
+- Which SKUs are driving returns and damages?
+- Which products are growing, declining, or seasonal?
 
 This dashboard provides a centralized decision-support system to address these challenges.
 
